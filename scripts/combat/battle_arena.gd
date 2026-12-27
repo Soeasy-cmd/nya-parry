@@ -1218,7 +1218,7 @@ func _build_hud() -> void:
 
 	_overlay_btn_support = Button.new()
 	_overlay_btn_support.focus_mode = Control.FOCUS_NONE
-	_overlay_btn_support.text = "☕ 请哈基米吃罐头"
+	_overlay_btn_support.text = "♥ 请哈基米吃罐头"
 	_overlay_btn_support.custom_minimum_size = Vector2(195, 48)
 	_overlay_btn_support.visible = false
 	_overlay_btn_support.pressed.connect(func():
@@ -1278,7 +1278,7 @@ func _build_hud() -> void:
 	sm.add_child(svb)
 
 	var stitle := Label.new()
-	stitle.text = "☕ 请哈基米吃一罐星光罐头！"
+	stitle.text = "♥ 请哈基米吃一罐星光罐头！"
 	stitle.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	stitle.add_theme_font_size_override("font_size", 24)
 	stitle.add_theme_color_override("font_color", Color(1.0, 0.88, 0.45))

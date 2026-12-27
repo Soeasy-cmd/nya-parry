@@ -188,7 +188,7 @@ func _build_ui() -> void:
 	root_vb.add_child(cta_row)
 
 	_start_btn = Button.new()
-	_start_btn.text = "⚔️   开  始  游  戏"
+	_start_btn.text = "◆   开  始  游  戏"
 	_start_btn.custom_minimum_size = Vector2(340, 62)
 	_start_btn.add_theme_font_size_override("font_size", 26)
 	_start_btn.add_theme_color_override("font_color", Color(1.0, 0.97, 0.86))
@@ -217,7 +217,7 @@ func _build_ui() -> void:
 	root_vb.add_child(sub_row)
 
 	var gallery_btn := Button.new()
-	gallery_btn.text = "🎨 星穹图鉴 & BGM 鉴赏 (%d/6)" % GameManager.unlocked_boss_ids.size()
+	gallery_btn.text = "★ 星穹图鉴 & BGM 鉴赏 (%d/6)" % GameManager.unlocked_boss_ids.size()
 	gallery_btn.custom_minimum_size = Vector2(240, 40)
 	gallery_btn.pressed.connect(func():
 		AudioManager.play_sfx("ui_click")
@@ -230,7 +230,7 @@ func _build_ui() -> void:
 	sub_row.add_child(gallery_btn)
 
 	var support_btn := Button.new()
-	support_btn.text = "☕ 请哈基米吃罐头 · 支持开发"
+	support_btn.text = "♥ 请哈基米吃罐头 · 支持开发"
 	support_btn.custom_minimum_size = Vector2(235, 40)
 	support_btn.pressed.connect(func():
 		AudioManager.play_sfx("ui_confirm")
@@ -257,7 +257,7 @@ func _build_ui() -> void:
 	root_vb.add_child(teaser_row)
 
 	var lock_endless := Button.new()
-	lock_endless.text = "🔒 无尽修罗连战 & 竞速榜（后续更新计划）"
+	lock_endless.text = "◇ 无尽修罗连战 & 竞速榜（后续更新计划）"
 	lock_endless.modulate = Color(0.82, 0.84, 0.94, 0.82)
 	lock_endless.custom_minimum_size = Vector2(305, 34)
 	lock_endless.pressed.connect(func():
@@ -269,7 +269,7 @@ func _build_ui() -> void:
 	teaser_row.add_child(lock_endless)
 
 	var lock_boss7 := Button.new()
-	lock_boss7.text = "🔒 神秘第 7 Boss「算力奇点」& 哈基米换装"
+	lock_boss7.text = "◇ 神秘第 7 Boss「算力奇点」& 哈基米换装"
 	lock_boss7.modulate = Color(0.95, 0.82, 0.98, 0.85)
 	lock_boss7.custom_minimum_size = Vector2(305, 34)
 	lock_boss7.pressed.connect(func():
@@ -400,7 +400,7 @@ func _build_gallery_popup() -> void:
 	var hdr_row := HBoxContainer.new()
 	gvb.add_child(hdr_row)
 	var gtitle := Label.new()
-	gtitle.text = "🎨 星穹图鉴 & 原声 BGM 鉴赏室"
+	gtitle.text = "★ 星穹图鉴 & 原声 BGM 鉴赏室"
 	gtitle.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	gtitle.add_theme_font_size_override("font_size", 24)
 	gtitle.add_theme_color_override("font_color", Color(1.0, 0.92, 0.65))
@@ -433,7 +433,7 @@ func _build_gallery_popup() -> void:
 		var bid := str(b["id"])
 		var unlocked := GameManager.unlocked_boss_ids.has(bid)
 		var tbtn := Button.new()
-		tbtn.text = ("★ " if unlocked else "🔒 ") + "S%d %s" % [int(b["stage"]), str(b["name"])]
+		tbtn.text = ("★ " if unlocked else "◇ ") + "S%d %s" % [int(b["stage"]), str(b["name"])]
 		tbtn.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 		var idx := i
 		tbtn.pressed.connect(func():
@@ -530,7 +530,7 @@ func _build_support_popup() -> void:
 	var svb: VBoxContainer = shell[1]
 
 	var stitle := Label.new()
-	stitle.text = "☕ 请哈基米吃星光罐头 · 后续更新路线图"
+	stitle.text = "♥ 请哈基米吃星光罐头 · 后续更新路线图"
 	stitle.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	stitle.add_theme_font_size_override("font_size", 24)
 	stitle.add_theme_color_override("font_color", Color(1.0, 0.90, 0.48))
@@ -617,12 +617,12 @@ func _select_mode(mode: String) -> void:
 	if mode == "rush":
 		_mode_desc_lbl.text = "从 Stage 1 兜宝一路连续讨伐至 Stage 6 恰特姬，解锁完整结局 CG 与 S+~C 战绩评级！"
 		if _start_btn:
-			_start_btn.text = "⚔️   开  始  游  戏（六关主线）"
+			_start_btn.text = "◆   开  始  游  戏（六关主线）"
 	else:
 		var b := GameConfig.get_boss_data(_selected_stage_idx)
 		_mode_desc_lbl.text = "自由选择任意一位 Boss 单独挑战，适合熟悉弹反节奏或录制高光片段！（当前已选：Stage %d %s）" % [int(b["stage"]), str(b["name"])]
 		if _start_btn:
-			_start_btn.text = "⚔️   开  始  挑  战（Stage %d %s）" % [int(b["stage"]), str(b["name"])]
+			_start_btn.text = "◆   开  始  挑  战（Stage %d %s）" % [int(b["stage"]), str(b["name"])]
 
 
 func _select_stage(idx: int) -> void:

@@ -1,0 +1,2 @@
+NotoSansSC-Medium-Subset.otf is a character-subset build of Noto Sans CJK SC Medium
+(https://github.com/notofonts/noto-cjk), licensed under the SIL Open Font License 1.1 (OFL-1.1).
