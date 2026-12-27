@@ -48,11 +48,11 @@
 - **⚡ 爱发电支持作者**：[https://ifdian.net/a/soeasy-cmd](https://ifdian.net/a/soeasy-cmd)
 - **📺 作者主页**：B 站 [Soeasy-cmd](https://space.bilibili.com/3493113129601078) ｜ 小红书号 `49134984797` ｜ 小黑盒 ID `82231570`
 
-### 💬 作者寄语 / Note from the Dev
+### 💬 作者寄语与更新路线 / Note from the Dev & Roadmap
 
-> 这是我的第一款独立游戏，难度稍微有点硬核（手残党推荐先开「简单模式」爽快打铁！）。目前版本主打六关 Boss 连战，但这只是一个开始——后续还计划继续打磨**全新场景、更多模式玩法、新角色以及完整剧情剧本**。如果这款小游戏让你玩得开心，欢迎点个赞或请哈基米吃罐罐头，你们的支持就是我继续做下去的最大动力，谢谢大家！
+> 这是我的第一款独立游戏，难度稍微有点硬核（手残党推荐先开「简单模式」爽快打铁！）。目前版本主打六关 Boss 连战，但这只是一个开始——如果得到大家的喜欢与打赏支持，我将在**下个版本（v1.1）第一时间优先推出「游戏内中/英文一键切换」**，并持续打磨**全新场景、更多模式玩法、新角色以及完整剧情剧本**。如果这款小游戏让你玩得开心，欢迎点个赞或请哈基米吃罐罐头，你们的支持就是我继续做下去的最大动力，谢谢大家！
 >
-> *This is my very first indie game, and it can be a bit challenging (feel free to start on Story Mode!). v1.0 focuses on a 6-Boss Rush, and it's only the beginning—I plan to keep building new arenas, new game modes, new characters, and story content. Any support or tip means the world to a solo dev—thank you for playing!*
+> *This is my very first indie game, and it can be a bit challenging (feel free to start on Story Mode!). Right now v1.0 focuses on a 6-Boss Rush in Chinese—and this is only the beginning! With player support and tips, my **#1 priority for the next update (v1.1) is shipping a full in-game English / Chinese language toggle ASAP**, followed by new arenas, new game modes, new characters, and story content. Thank you so much for playing!*
 
 ---
 
