@@ -1,0 +1,57 @@
+name: Build Windows & Web and Deploy GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build_and_deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Godot 4.8 and Export Templates
+        uses: chickensoft-games/setup-godot@v2
+        with:
+          version: 4.8.0
+          use-dotnet: false
+          include-templates: true
+
+      - name: Export Single-Threaded WebGL2 Build
+        run: |
+          mkdir -p build/web
+          godot --headless --verbose --export-release "Web" build/web/index.html
+
+      - name: Export Windows Desktop High-FPS Build
+        run: |
+          mkdir -p build/windows
+          godot --headless --verbose --export-release "Windows Desktop" build/windows/NYA_PARRY.exe
+
+      - name: Upload Windows Build Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: NYA_PARRY_Windows_x64
+          path: build/windows/
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: build/web
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

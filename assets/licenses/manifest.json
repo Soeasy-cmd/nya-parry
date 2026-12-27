@@ -1,0 +1,188 @@
+{
+  "project": "NYA! PARRY",
+  "generated_at": "2026-12-26T12:24:17",
+  "license_policy": {
+    "allowed": [
+      "Apache-2.0",
+      "CC0-1.0",
+      "MIT"
+    ],
+    "rejected": [
+      "CC-BY-NC",
+      "NC",
+      "All Rights Reserved",
+      "Unknown",
+      "Commercial Game Rips"
+    ]
+  },
+  "assets": [
+    {
+      "file": "assets/audio/sfx/parry_perfect_01.wav",
+      "description": "Perfect parry metallic katana ring var 1",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/parry_perfect_02.wav",
+      "description": "Perfect parry metallic katana ring var 2",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/parry_perfect_03.wav",
+      "description": "Perfect parry metallic katana ring var 3",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/guard_block_01.wav",
+      "description": "Normal guard iron block var 1",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/guard_block_02.wav",
+      "description": "Normal guard iron block var 2",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/sword_swing_01.wav",
+      "description": "Katana light swing 1",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/sword_swing_02.wav",
+      "description": "Katana light swing 2",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/sword_swing_03.wav",
+      "description": "Katana heavy finisher swing 3",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/hit_flesh_01.wav",
+      "description": "Sword hit connect var 1",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/hit_flesh_02.wav",
+      "description": "Sword hit connect var 2",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/player_hurt.wav",
+      "description": "Player damage impact",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/perilous_kanji.wav",
+      "description": "Perilous kanji warning gong",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/glint_telegraph.wav",
+      "description": "Weapon glint parry timing anchor",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/dodge_whoosh.wav",
+      "description": "Directional dodge dash whoosh",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/stomp_kick.wav",
+      "description": "Mid-air head stomp posture impact",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/heal_drink.wav",
+      "description": "Starlight flask heal chime",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/posture_break.wav",
+      "description": "Boss posture break shatter",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/deathblow_execute.wav",
+      "description": "Deathblow execution strike",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/phase_transition.wav",
+      "description": "Boss phase 2 dark awakening",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/ui_click.wav",
+      "description": "UI hover/click",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    },
+    {
+      "file": "assets/audio/sfx/ui_confirm.wav",
+      "description": "UI confirm chime",
+      "license": "CC0-1.0",
+      "source": "Procedural DSP synthesis (scripts/fetch_assets.py)",
+      "commercial_use": true,
+      "peak_dbfs": -1.0
+    }
+  ]
+}

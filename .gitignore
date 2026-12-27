@@ -1,0 +1,24 @@
+# Godot 4 cache & local editor files
+.godot/
+*.translation
+export_credentials.cfg
+
+# Raw art dropzones, matting zips & local build artifacts (keep git repo lean!)
+素材/
+assets_dropzone/
+build/
+dist/
+tools/*.zip
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Local planning notes, prompt checklists, personal account sheet & machine-specific launcher
+PROJECT_MEMORY.md
+平台账号信息.txt
+发布指南与宣传文案.md
+命名对照表.txt
+方案.txt
+开始试玩.bat
+*生图*.md
